@@ -31,7 +31,7 @@ function show(view) {
 }
 
 document.getElementById('name').textContent = asked.get('name') || '';
-if (!/^[a-z_]+$/.test(theme)) {
+if (!/^[a-z0-9_]{1,32}$/.test(theme)) {
   none();
 } else {
   clip.addEventListener('error', none);
