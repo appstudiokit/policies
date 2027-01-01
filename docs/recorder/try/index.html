@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Theme preview</title>
+<link rel="stylesheet" href="try.css">
+</head>
+<body>
+<h1 id="name"></h1>
+<p id="none" hidden>No preview for this theme yet.</p>
+<main id="stage">
+  <div class="frame">
+    <video id="clip" muted loop autoplay playsinline></video>
+    <img id="still" alt="" hidden>
+    <button id="record" type="button" aria-label="Record"></button>
+  </div>
+  <nav>
+    <button type="button" data-view="home" class="on">Record</button>
+    <button type="button" data-view="list">Recordings</button>
+    <button type="button" data-view="settings">Settings</button>
+  </nav>
+  <p class="hint">A preview with a sample voice. Tap the round button to see it record.</p>
+</main>
+<script src="try.js"></script>
+</body>
+</html>

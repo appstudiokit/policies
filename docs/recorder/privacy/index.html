@@ -47,6 +47,7 @@ h2 { margin-top: 2rem; font-size: 1.2rem; }
 <p>If you have a subscription, the app sends its purchase token to our server to get the paid themes. The server asks Google whether the subscription is live and keeps nothing.</p>
 <p>Themes in the theme shop are bought one at a time. To send one, the app passes its purchase token to our server, which asks Google whether it was paid for and keeps nothing.</p>
 <p>When you buy or download a shop theme, and only then, the app asks Google Play Integrity to confirm that the phone and this copy of the app are genuine. Google receives information about the device and the app to do this, and our server reads Google's answer without storing it. A phone that cannot be confirmed, such as a rooted one, cannot buy shop themes; the rest of the app works as before.</p>
+<p>When you tap Try on a theme, the app loads a preview page from GitHub Pages, which receives your IP address to deliver it. Nothing else is sent.</p>
 <p>Our server runs on Cloudflare, which processes your IP address to deliver each request and to limit how often requests can be made.</p>
 
 <h2>Feedback</h2>
