@@ -31,6 +31,8 @@ function show(view) {
 }
 
 document.getElementById('name').textContent = asked.get('name') || '';
+// A clip can fail on a poor connection, so the page offers to load it all again.
+document.getElementById('retry').addEventListener('click', () => location.reload());
 if (!/^[a-z0-9_]{1,32}$/.test(theme)) {
   none();
 } else {
